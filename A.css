@@ -1,0 +1,22 @@
+h1{
+	color: red;
+}
+P,li{
+	color: green;
+}
+li{
+	list-style-type: none;
+}
+.special{
+	color: orange;
+	font-weight: bold;
+}
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f5f0;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
